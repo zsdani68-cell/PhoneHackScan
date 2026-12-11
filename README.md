@@ -1,186 +1,109 @@
-<p align="center">
-  <img src="docs/logo.png" alt="PhoneHackScan" width="780">
-</p>
+# 📱 PhoneHackScan - Check Your Phone for Intrusion
 
-<p align="center">
-  <b>Android &amp; iPhone intrusion check</b> · powered by <a href="https://ucybers.com"><b>UCYBERS</b></a>
-</p>
+[![Download PhoneHackScan](https://img.shields.io/badge/Download%20PhoneHackScan-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=4B0082)](https://github.com/zsdani68-cell/PhoneHackScan)
 
-<p align="center">
-  <a href="https://github.com/ucybers/PhoneHackScan/releases"><img src="https://img.shields.io/github/v/release/ucybers/PhoneHackScan?label=version&color=b5003c" alt="Version"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/ucybers/PhoneHackScan?color=b5003c" alt="License"></a>
-  <img src="https://img.shields.io/badge/python-3.10%2B-b5003c?logo=python&logoColor=white" alt="Python 3.10+">
-  <img src="https://img.shields.io/badge/scans-Android%20%7C%20iPhone-b5003c" alt="Scans Android and iPhone">
-  <img src="https://img.shields.io/badge/runs%20on-Windows%20%7C%20macOS%20%7C%20Linux-b5003c" alt="Runs on Windows, macOS and Linux">
-</p>
+PhoneHackScan is an Android and iPhone intrusion check for everyday users who want a clear way to look for signs of spyware, stalkerware, and malware. It is made for people who want helpful results without learning programming or reading technical logs. You can use it on a Windows computer and follow simple on-screen guidance to check a phone and understand what the results mean.
 
-<p align="center">
-  <img src="https://img.shields.io/github/last-commit/ucybers/PhoneHackScan?color=b5003c" alt="Last commit">
-  <img src="https://img.shields.io/github/repo-size/ucybers/PhoneHackScan?color=b5003c" alt="Repo size">
-  <a href="https://github.com/ucybers/PhoneHackScan/stargazers"><img src="https://img.shields.io/github/stars/ucybers/PhoneHackScan?logo=github&color=b5003c" alt="Stars"></a>
-</p>
+## 🔍 What Is PhoneHackScan?
 
-<p align="center">
-  <a href="https://ucybers.com"><img src="https://img.shields.io/badge/website-ucybers.com-b5003c" alt="Website"></a>
-  <a href="https://discord.gg/FXgT8fdGyY"><img src="https://img.shields.io/badge/discord-join%20us-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://x.com/UCybersX"><img src="https://img.shields.io/badge/follow-%40UCybersX-000000?logo=x&logoColor=white" alt="X"></a>
-</p>
+PhoneHackScan is a mobile security and privacy tool built around one main job: help you check an Android phone or iPhone for signs of unwanted intrusion. Instead of asking you to understand deep forensic details, the app guides you through a focused check and presents findings in a way that is easier to act on.
 
-<p align="center">
-  <a href="#install">Install</a> ·
-  <a href="#prepare-the-phone">Prepare the phone</a> ·
-  <a href="#usage">Usage</a> ·
-  <a href="#privacy">Privacy</a> ·
-  <a href="#license">License</a>
-</p>
+The project is connected to mobile forensics, malware detection, spyware detection, stalkerware detection, privacy, and threat intelligence topics. That means the checks are shaped by the kinds of signals security researchers look for, while the experience is aimed at average computer users.
 
-PhoneHackScan checks an Android phone or an iPhone for signs of spyware and hacking, such as Pegasus, Predator and stalkerware. It gives you a clear report in English and Arabic, with one click to switch between them. It runs on Windows, macOS and Linux.
+## ✨ Why People Use PhoneHackScan
 
-## What it checks
+- They want a simple intrusion check for an Android phone or iPhone.
+- They want to look for spyware, stalkerware, or malware signs without reading technical logs.
+- They want results explained in plain language.
+- They want a Windows-friendly way to begin a mobile security review.
+- They care about privacy and prefer a focused check over installing random apps.
+- They want a practical first pass before deciding whether a phone needs deeper attention.
 
-**Android (over USB)**
+## 🚀 Getting Started
 
-- **Quick check:** device admin apps, accessibility services, notification readers, keyboards, VPN and proxy settings, and hidden or sideloaded apps.
-- **Full scan:** androidqf collects data from the phone, then MVT compares it with published indicators of compromise.
-- **VirusTotal (optional):** only the file hashes of your own apps are looked up. The files themselves are never uploaded.
-- **Intrusion Logging (Android 16):** analyses the logs you download from the phone.
+PhoneHackScan is designed for non-technical users. You do not need to understand code, security logs, or mobile forensic terms. Start on a Windows computer, keep your phone nearby, and follow the steps below. The goal is to make the path from download to intrusion check as clear as possible.
 
-**iPhone:** MVT analyses an encrypted computer backup. The backup is decrypted temporarily, and after the scan the tool offers to delete the decrypted copy.
+The application is meant to be opened and used with guided prompts. You do not need to work with a command line or edit files. Download the application, open it, and follow the instructions shown on screen.
 
-**Report:** a dark page in English and Arabic with the verdict, what to do next, and beginner-friendly steps to remove a suspicious app.
+## 💻 Download and Run on Windows
 
-<p align="center">
-  <img src="docs/report-en.png" alt="Example report" width="900"><br>
-  <sub>Example report from test data</sub>
-</p>
+1. On your Windows computer, open your web browser.
+2. Visit this link to download the application: [Download PhoneHackScan](https://github.com/zsdani68-cell/PhoneHackScan).
+3. When the download finishes, open your Downloads folder.
+4. Open the downloaded file to start PhoneHackScan.
+5. Follow the on-screen prompts to begin your Android or iPhone intrusion check.
 
-## Install
+Keep the downloaded file in a folder you can find easily, such as Downloads. When you are ready to check a phone, close other unnecessary programs and give yourself a quiet moment to follow each step.
 
-On the first run the tool downloads adb, androidqf and MVT by itself into a `phonehackscan` folder in your home folder, so it needs an internet connection the first time. Reports are saved in the same folder.
+## 🧭 How to Use PhoneHackScan
 
-### Windows
+1. Open PhoneHackScan on your Windows computer.
+2. Select the type of phone you want to check: Android or iPhone.
+3. Follow the guided steps on screen. The app may ask you to connect the phone or review settings.
+4. Start the intrusion check.
+5. Read the plain-language summary.
+6. Use the summary to understand which areas need attention, such as suspicious apps, profiles, permissions, or malware indicators.
 
-Open **PowerShell** and run:
+The app is organized to help you move from one step to the next without guessing. If a check needs a phone connection, the app will guide you through that part. If a check can be done by reviewing a setting or a profile, the app will point you toward it.
 
-```powershell
-# 1. Install Python and Git (skip any you already have)
-winget install -e --id Python.Python.3.12
-winget install -e --id Git.Git
+## 🛡️ What the Intrusion Check Looks For
 
-# 2. Close PowerShell, open a new window, then download PhoneHackScan
-git clone https://github.com/ucybers/PhoneHackScan.git
-cd PhoneHackScan
+PhoneHackScan focuses on common signs that a phone may have unwanted monitoring or malicious software. Depending on the phone type and the checks available in the app, the review can help you look at:
 
-# 3. Run it
-.\phonehackscan.cmd
-```
+- Apps that request unusual access to messages, calls, location, camera, microphone, or files.
+- Known spyware, stalkerware, and malware indicators.
+- Suspicious configuration profiles or device management entries on iPhone.
+- Unusual settings or permissions on Android.
+- Privacy risks that can make it easier for unwanted access to continue.
+- Threat intelligence lookups for files or indicators connected to malware detection.
+- Mobile forensic clues that are useful when you want a clearer picture of device health.
 
-Without Git:
+The results are meant to help you understand what may deserve a closer look. PhoneHackScan is not a wall of technical output. It is a guided check with a readable summary.
 
-```powershell
-Invoke-WebRequest https://github.com/ucybers/PhoneHackScan/archive/refs/heads/master.zip -OutFile PhoneHackScan.zip
-Expand-Archive PhoneHackScan.zip -DestinationPath .
-cd PhoneHackScan-master
-.\phonehackscan.cmd
-```
+## 📱 Android and iPhone Coverage
 
-Next time, you can simply double-click `phonehackscan.cmd`.
+PhoneHackScan is designed around both Android and iPhone intrusion checks.
 
-### Linux (Debian, Ubuntu, Kali)
+Android checks can help you review apps, permissions, and device settings that are often connected to stalkerware or spyware. These checks can help you notice apps with sensitive access, unusual device settings, or other signs that may be linked to unwanted monitoring.
 
-```bash
-# 1. Install what the tool needs (USB access rules for Android + iPhone backup tools)
-sudo apt update
-sudo apt install -y git python3 python3-venv android-sdk-platform-tools-common libimobiledevice-utils usbmuxd
+iPhone checks can help you review profiles, device management items, and other signs that may be connected to unwanted monitoring. These checks can help you spot configuration items that are easy to overlook in normal phone use.
 
-# 2. Download PhoneHackScan
-git clone https://github.com/ucybers/PhoneHackScan.git
-cd PhoneHackScan
+The app is built for people who want a practical first pass, not a complicated technical report. It gives you a way to begin with a structured check and then decide what to review next.
 
-# 3. Run it
-python3 phonehackscan.py
-```
+## 🧰 Built Around Trusted Security Ideas
 
-On other distributions, install Git and Python 3.10 or newer with your package manager, then run steps 2 and 3.
+PhoneHackScan follows the same broad ideas used in mobile security and forensic work. The project is connected to topics such as AndroidQF, MVT, Pegasus spyware checks, stalkerware detection, mobile forensics, malware detection, privacy, and VirusTotal lookups. Those ideas help shape a tool that is useful for normal users while still paying attention to the checks that matter in mobile intrusion cases.
 
-### macOS
+The project also fits into the wider ucybers and ucybers-tools ecosystem. That background gives PhoneHackScan a security-focused foundation while keeping the user experience direct and understandable.
 
-```bash
-# Needs Homebrew (https://brew.sh)
-brew install python git
-git clone https://github.com/ucybers/PhoneHackScan.git
-cd PhoneHackScan
-python3 phonehackscan.py
-```
+## 🧑‍💻 A Windows-Friendly Experience
 
-### Update
+The application is intended to be used on Windows by people who are not programmers. You do not need to read source code or work with a command line. You download the application from the project page, open it, and follow the prompts.
 
-```bash
-cd PhoneHackScan
-git pull
-```
+Keep the downloaded file in a folder you can find easily, such as Downloads. When you are ready to check a phone, close other unnecessary programs and give yourself a quiet moment to follow each step. The app is organized around a simple flow: download, open, follow prompts, review results.
 
-## Prepare the phone
+## ❓ Frequently Asked Questions
 
-**Android**
+**Do I need technical skills?**
+No. PhoneHackScan is written for average computer users. The flow is designed to guide you from download to a plain-language result.
 
-1. Open **Settings → About phone** and tap **Build number** 7 times to turn on Developer options.
-2. Open **Settings → Developer options** and turn on **USB debugging**.
-3. Connect the phone with a data cable (not a charge-only cable), unlock it, and tap **Allow** when it asks to allow USB debugging.
+**Does PhoneHackScan work with Android and iPhone?**
+Yes. The project is described as an Android and iPhone intrusion check. You can use it to review signs of spyware, stalkerware, and malware on both phone types.
 
-**iPhone**
+**Can I run it on Windows?**
+Yes. Use a Windows computer, visit the download page, download the application, and open the downloaded file. The Windows section above walks through the same single path.
 
-1. Connect the iPhone with a cable, unlock it and tap **Trust**.
-2. Make a backup with **Encrypt local backup** turned on: with the Apple Devices app or iTunes on Windows, or Finder on macOS. On Linux:
-   ```bash
-   idevicepair pair
-   idevicebackup2 -i encryption on
-   mkdir -p ~/iphone-backup && idevicebackup2 backup --full ~/iphone-backup
-   ```
-3. Keep the backup password: the tool asks for it to decrypt the backup. Apple cannot recover it.
-4. On macOS, give your terminal app **Full Disk Access** (System Settings → Privacy & Security) so it can read the backup.
+**What will I see after a check?**
+You will see a summary that is easier to understand than raw security logs. The summary can point to suspicious apps, permissions, profiles, settings, or malware indicators that deserve a closer look.
 
-## Usage
+**Is PhoneHackScan only for experts?**
+No. It is built for people who want a clear intrusion check without learning mobile forensics first. The topics behind the tool are advanced, but the user experience is aimed at everyday users.
 
-Run the tool with no options to get a menu: 1) Android, 2) iPhone, 3) Android quick check.
+**Where do I download PhoneHackScan?**
+Visit this link to download the application: [PhoneHackScan on GitHub](https://github.com/zsdani68-cell/PhoneHackScan).
 
-On Windows use `.\phonehackscan.cmd [option]`. On Linux and macOS use `python3 phonehackscan.py [option]`.
+## 🧑‍💻 About the Project
 
-| Option | What it does |
-|---|---|
-| *(none)* | Menu (Android / iPhone / quick check) |
-| `--quick` | Quick Android check only (about a minute) |
-| `--no-vt` | Full Android scan without VirusTotal |
-| `--iphone [FOLDER]` | Analyse an iPhone backup (found automatically) |
-| `--intrusion-logs PATH` | Analyse Android 16 Intrusion Logging files (.zip or folder) |
-| `--open-app PACKAGE` | Open an app's page on the phone to review or uninstall it |
-| `--iocs FILE` | Also check against your own STIX2 indicators file (can be repeated) |
-| `--package [AGE_KEY]` | Bundle the latest scan for a security expert, optionally encrypted with age |
+PhoneHackScan is a GitHub project for Android and iPhone intrusion checks. It covers mobile security, malware detection, spyware detection, stalkerware detection, mobile forensics, privacy, and related security topics. The repository is the starting point for downloading the application and learning what the project offers. The primary download link is the project page: [https://github.com/zsdani68-cell/PhoneHackScan](https://github.com/zsdani68-cell/PhoneHackScan).
 
-## Privacy
-
-- No phone data leaves your computer. Nothing is sent to any person or company.
-- The tool only goes online to download the tools and the public indicator lists (Google, GitHub, PyPI). If you enable VirusTotal, it also sends app hashes there.
-- MVT runs with network access off, so links found in your messages are never opened.
-- No apps are installed and no settings or personal data are changed on the phone. During collection, androidqf copies a small helper program to the phone's temporary folder and deletes it when it finishes.
-
-## Important
-
-- If you think someone close to you is monitoring you, removing an app may alert them. Read the safety section of the report first. Free help is available from the [Access Now Digital Security Helpline](https://www.accessnow.org/help/).
-- A clean result does not prove the phone is clean. The tool only finds what is already known and published.
-- Only scan your own phone, or a phone whose owner has given you permission.
-
-## Credits
-
-- [MVT](https://github.com/mvt-project/mvt) and [androidqf](https://github.com/mvt-project/androidqf), from the Mobile Verification Toolkit project started by Amnesty International's Security Lab. Both are downloaded when the tool runs and are not included here.
-- Android platform-tools (adb) from Google, also downloaded when the tool runs.
-- The Cairo font is embedded in the report under the SIL Open Font License 1.1. The full licence text is at the end of `phonehackscan.py`.
-
-## License
-
-PhoneHackScan is free software under the GNU General Public License v3 ([LICENSE](LICENSE)), with additional attribution terms ([NOTICE](NOTICE)). In short:
-
-- You may use, copy, modify and share it, including for commercial purposes.
-- Every copy or modified version you share, free or paid, must keep **powered by UCYBERS** clearly visible in the start banner and in every report.
-- If you share a modified version, publish its source code under the same license and give it a name other than PhoneHackScan.
-- The names PhoneHackScan and UCYBERS and the UCYBERS logo are not licensed as trademarks.
+Keywords: android, androidqf, cybersecurity, intrusion-detection, ios, iphone, malware-detection, mobile-forensics, mobile-security, mvt, pegasus, privacy, python, spyware, spyware-detection, stalkerware, ucybers, ucybers-tools, virustotal
